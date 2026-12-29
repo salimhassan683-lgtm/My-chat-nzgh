@@ -1,1 +1,39 @@
-gggg
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيق المراسلة</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#ece5dd}
+header{background:#075e54;color:white;padding:15px;font-size:20px;font-weight:bold}
+#chat{padding:15px;height:70vh;overflow-y:auto}
+.msg{background:#dcf8c6;padding:10px;border-radius:10px;margin:8px 0;max-width:75%;width:fit-content}
+.other{background:white}
+.bar{display:flex;padding:10px;background:#f0f0f0;position:fixed;bottom:0;right:0;left:0}
+input{flex:1;padding:12px;border:none;border-radius:25px;font-size:16px}
+button{background:#25d366;color:white;border:none;width:50px;height:50px;border-radius:50%;font-size:20px;margin-right:8px}
+</style>
+</head>
+<body>
+<header>💬 محادثة صديقي</header>
+<div id="chat">
+<div class="msg other">أهلًا 👋 كيف حالك؟</div>
+</div>
+<div class="bar">
+<input id="text" placeholder="اكتب رسالة">
+<button onclick="send()">➤</button>
+</div>
+<script>
+function send(){
+let t=document.getElementById( text );
+if(t.value.trim()==  )return;
+let d=document.createElement( div );
+d.className= msg ;
+d.textContent=t.value;
+document.getElementById( chat ).appendChild(d);
+t.value=  ;
+}
+</script>
+</body>
+</html>
